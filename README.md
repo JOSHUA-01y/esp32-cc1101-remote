@@ -1,9 +1,16 @@
 # UNI-REMOTE · ESP32-S3 + CC1101 Sub-GHz 万能遥控器（按键版）
 
+[![Release](https://img.shields.io/github/v/release/JOSHUA-01y/esp32-cc1101-remote)](https://github.com/JOSHUA-01y/esp32-cc1101-remote/releases)
+[![License](https://img.shields.io/github/license/JOSHUA-01y/esp32-cc1101-remote)](LICENSE)
+[![PlatformIO](https://img.shields.io/badge/build-PlatformIO-orange)](platformio.ini)
+
 **不用手机。** 4 个按键 + 一块小屏，长按学习、短按发射，就是一个加强版的「对拷遥控器」。
 码库存成 Flipper Zero / Bruce 的 `.sub` 格式，可以直接吃社区里上万条现成信号文件。
 
 整套成本约 70–90 元。
+
+> **直接下载固件**：[firmware.bin](https://github.com/JOSHUA-01y/esp32-cc1101-remote/releases/download/v1.0.0/firmware.bin)（1066 KB，烧到 `0x0`）
+> **买什么**：[docs/bom.md](docs/bom.md) · **怎么验**：[docs/verify.md](docs/verify.md)
 
 ---
 
